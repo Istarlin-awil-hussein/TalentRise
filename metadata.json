@@ -1,0 +1,8 @@
+{
+  "name": "TalentBridge – Unlocking Displaced Talent",
+  "description": "Digital employment, credential recognition, work readiness, mentorship, and AI career guidance platform for displaced professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
